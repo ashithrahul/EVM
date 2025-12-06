@@ -14,7 +14,6 @@ interface Candidate {
 
 function App() {
   const [activeTab, setActiveTab] = useState<'ward' | 'block' | 'district'>('ward');
-  const [selectedCandidate, setSelectedCandidate] = useState<Candidate | null>(null);
   const [showSuccess, setShowSuccess] = useState(false);
   const [votedCandidate, setVotedCandidate] = useState<Candidate | null>(null);
   const [votingKey, setVotingKey] = useState(0);
@@ -38,7 +37,7 @@ function App() {
     {
       id: 3,
       name: 'സുധിനി രാജീവൻ',
-      party: 'INC',
+      party: 'UDF',
       image: '/assets/image.png',
       symbol: '/assets/Hand_INC.svg',
     },
@@ -183,7 +182,6 @@ function App() {
 
   // Monitor when a candidate is selected to show success page
   const handleCandidateSelected = useCallback((candidate: Candidate) => {
-    setSelectedCandidate(candidate);
     setTimeout(() => {
       setVotedCandidate(candidate);
       setShowSuccess(true);
@@ -193,7 +191,6 @@ function App() {
   const handleVoteAgain = () => {
     setShowSuccess(false);
     setVotedCandidate(null);
-    setSelectedCandidate(null);
     setVotingKey(prev => prev + 1); // Force EVMachine to reset
   };
 

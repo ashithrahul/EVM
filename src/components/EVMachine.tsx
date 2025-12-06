@@ -42,7 +42,7 @@ interface EVMachineProps {
   onVote?: (candidate: Candidate) => void;
 }
 
-const EVMachine = ({ candidates, title, type = 'ward', onVote }: EVMachineProps) => {
+const EVMachine = ({ candidates, type = 'ward', onVote }: EVMachineProps) => {
   const [selectedCandidate, setSelectedCandidate] = useState<number | null>(null);
   const [blinkingLight, setBlinkingLight] = useState<number | null>(null);
   const [isVoted, setIsVoted] = useState(false);
