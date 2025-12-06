@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="100" viewBox="0 0 460 100">
+  <defs>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#254b7c;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#5e8d7d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#254b7c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Decorative Border -->
+  <rect x="5" y="5" width="450" height="90" fill="none" stroke="url(#textGrad)" stroke-width="3" rx="10"/>
+  
+  <!-- Main Heading Text -->
+  <text x="230" y="40" font-family="Arial, sans-serif" font-size="32" fill="url(#textGrad)" text-anchor="middle" font-weight="bold">വിജയകരമായി</text>
+  <text x="230" y="70" font-family="Arial, sans-serif" font-size="28" fill="url(#textGrad)" text-anchor="middle" font-weight="bold">വോട്ട് ചെയ്തു</text>
+  
+  <!-- Decorative Elements -->
+  <circle cx="30" cy="50" r="8" fill="#4CAF50"/>
+  <circle cx="430" cy="50" r="8" fill="#4CAF50"/>
+  <path d="M 25 50 L 30 55 L 40 40" stroke="#fff" stroke-width="2" fill="none"/>
+  <path d="M 425 50 L 430 55 L 440 40" stroke="#fff" stroke-width="2" fill="none"/>
+</svg>

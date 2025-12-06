@@ -1,0 +1,87 @@
+/* Voting Tabs Styles */
+.voting-tabs {
+  display: flex;
+  width: 100%;
+  justify-content: space-around;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+.voting-tabs-button {
+  width: 200px;
+  height: 30px;
+  background-color: #cfcdcd;
+  border: 0px solid;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: medium;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.voting-tabs-button.ward {
+  color: #fff;
+  background-color: #cfcdcd;
+}
+
+.voting-tabs-button.ward:hover,
+.voting-tabs-button.ward.active {
+  background-color: gray;
+  color: #fff;
+}
+
+.voting-tabs-button.block {
+  background-color: #ffd7f2;
+  color: #fff;
+}
+
+.voting-tabs-button.block:hover {
+  background-color: #e0009d;
+}
+
+.voting-tabs-button.block.active {
+  background-color: #f75fc9;
+  color: #fff;
+}
+
+.voting-tabs-button.district {
+  background-color: #ceddec;
+  color: #fff;
+}
+
+.voting-tabs-button.district:hover {
+  background-color: #00b2df;
+}
+
+.voting-tabs-button.district.active {
+  background-color: #099abe;
+  color: #fff;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .voting-tabs {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .voting-tabs-button {
+    flex: 1 1 45%;
+    max-width: none;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .voting-tabs {
+    align-items: center;
+    gap: 5px;
+  }
+
+  .voting-tabs-button {
+    width: 90%;
+    height: 36px;
+    font-size: 0.85rem;
+  }
+}

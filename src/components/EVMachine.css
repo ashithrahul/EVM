@@ -1,0 +1,388 @@
+/* EVM Machine Styles */
+.evm-wrapper {
+  width: 100%;
+  height: auto;
+  opacity: 1;
+  border-radius: 26px;
+  border: 6px solid #d9d9d9;
+  padding: 18px 10px;
+  box-shadow: 0 0 29px -9px rgba(0, 0, 0, 0.25);
+  background: #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.evm-wrapper.tab-ward {
+  border: 6px solid #d9d9d9;
+  background: #f0f0f0;
+}
+
+.evm-wrapper.tab-block {
+  border: 6px solid rgb(248, 202, 216);
+  background: #f8cad8;
+}
+
+.evm-wrapper.tab-district {
+  border: 6px solid rgb(206, 221, 236);
+  background: #ceddec;
+}
+
+.evm-top-section-wrap {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background-color: #f7f7f7;
+  height: 54px;
+  border-radius: 10px 10px 0 0;
+  margin-bottom: 13px;
+}
+
+.evm-top-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0 40px;
+}
+
+.ready-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ready-text {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+}
+
+.status-indicator {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  transition: background-color 0.3s ease;
+}
+
+.status-indicator.ready {
+  background: #28a745;
+  box-shadow: 0 0 8px rgba(40, 167, 69, 0.6);
+}
+
+.status-indicator.busy {
+  background: #ff4040;
+  box-shadow: 0 0 8px rgba(255, 64, 64, 0.6);
+}
+
+.ballot-unit {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.ballot-text {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+}
+
+.unit-number {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+}
+
+.green-light {
+  width: 16px;
+  height: 16px;
+  background: #28a745;
+  border-radius: 33px;
+}
+
+.red-light {
+  background: #ff4040;
+}
+
+.voting-machine-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 12px 0;
+  width: 100%;
+}
+
+.vote-table {
+  border-collapse: unset;
+  border-spacing: 0;
+  width: 100%;
+  background: #f7f7f7;
+  color: #333;
+  font-family: Arial, sans-serif;
+  border-radius: 8px;
+}
+
+.vote-table td {
+  padding: 5px;
+  text-align: center;
+  border: 2px solid #d9d9d9;
+  font-size: 16px;
+}
+
+.evm-wrapper.tab-block .vote-table td {
+  border: 1px solid rgb(246, 246, 246);
+  background-color: #ffd7f2;
+}
+
+.evm-wrapper.tab-district .vote-table td {
+  border: 1px solid rgb(222, 248, 255);
+  background-color: #ceddec;
+}
+
+.vote-table tr {
+  border-bottom: 5px solid #d9d9d9;
+}
+
+.vote-table tr:first-child td {
+  border-top: none;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.vote-table tr:last-child td {
+  border-bottom: none;
+}
+
+.vote-table td:first-child {
+  border-left: none;
+  width: 10%;
+  white-space: nowrap;
+}
+
+.vote-table td:nth-child(2) {
+  width: 100%;
+}
+
+.vote-table td:last-child {
+  border-right: none;
+  width: 100%;
+  white-space: nowrap;
+}
+
+.vote-table tr:nth-child(2n) {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.voting-area-wrap {
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.evm-wrapper.tab-block .vote-table td.voting-area-wrap {
+  background-color: #f0f0f0;
+  border-left: 2px solid rgb(255, 215, 242) !important;
+  border-right: 2px solid rgb(255, 215, 242) !important;
+}
+
+.evm-wrapper.tab-district .vote-table td.voting-area-wrap {
+  background-color: #f0f0f0;
+  border-left: 2px solid rgb(222, 248, 255) !important;
+  border-right: 2px solid rgb(222, 248, 255) !important;
+}
+
+.red-blink-light {
+  width: 24px;
+  height: 24px;
+  opacity: 1;
+  border: none;
+  border-radius: 51px;
+  background: #79242b;
+  box-shadow: 0 0 4px rgba(219, 0, 18, 0.5);
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.light-color {
+  background: #ff4040;
+  box-shadow: 0 0 12px #ff4040;
+  animation: blink 0.5s infinite;
+}
+
+.light-color-green {
+  background: #28a745;
+  box-shadow: 0 0 12px #28a745;
+  animation: blink 0.5s infinite;
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.voting-press-button {
+  width: 80px;
+  height: 39px;
+  opacity: 1;
+  border: none;
+  border-radius: 12px;
+  background: #013a77;
+  cursor: pointer;
+  color: white;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.voting-press-button:hover:not(:disabled) {
+  background: #145aa4;
+}
+
+.voting-press-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.candidate-detail-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  height: 2rem;
+}
+
+.candidate-name {
+  font-size: 18px;
+  text-align: left;
+  font-weight: bolder;
+}
+
+.candidate-image {
+  width: 45px;
+  height: 45px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.candidate-image-evm {
+  height: auto;
+}
+
+.image-symbol-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .evm-top-section-wrap {
+    gap: 3rem;
+    height: 60px;
+  }
+}
+
+@media (max-width: 460px) {
+  h2 {
+    font-size: 16px;
+  }
+
+  .voting-press-button {
+    width: 56px;
+    height: 31px;
+    font-size: 12px;
+  }
+
+  .red-blink-light {
+    width: 17px;
+    height: 17px;
+  }
+
+  .candidate-name {
+    font-size: 15px;
+  }
+
+  .candidate-image {
+    width: 38px;
+    height: 38px;
+  }
+
+  .vote-table td {
+    padding: 5px;
+  }
+
+  .evm-top-section-wrap {
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 380px) {
+  h2 {
+    font-size: 14px;
+  }
+
+  .voting-press-button {
+    width: 48px;
+    height: 28px;
+    font-size: 12px;
+  }
+
+  .red-blink-light {
+    width: 14px;
+    height: 14px;
+  }
+
+  .candidate-name {
+    font-size: 15px;
+  }
+
+  .candidate-image {
+    width: 32px;
+    height: 32px;
+  }
+
+  .evm-top-section-wrap {
+    justify-content: space-between;
+    gap: 1rem;
+    height: auto;
+    padding: 8px 0;
+  }
+
+  .evm-wrapper {
+    padding: 12px 8px;
+    border-width: 4px;
+    border-radius: 18px;
+  }
+
+  .voting-area-wrap {
+    gap: 0.5rem;
+  }
+
+  .candidate-detail-wrap {
+    gap: 0.5rem;
+    height: auto;
+  }
+
+  .vote-table td {
+    font-size: 14px;
+    padding: 5px;
+    border-bottom: none;
+  }
+
+  .vote-table tr:first-child td {
+    font-size: 18px;
+  }
+
+  .vote-table {
+    border-radius: 6px;
+  }
+}

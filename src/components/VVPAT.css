@@ -1,0 +1,94 @@
+/* VVPAT Styles */
+.vvpat-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #fff;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;
+}
+
+.vvpat-wrapper {
+  position: relative;
+  width: 90vw;
+  max-width: 400px;
+  aspect-ratio: 1 / 2;
+}
+
+.vvpat-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  position: relative;
+  z-index: 10;
+}
+
+.voter-details-container {
+  position: absolute;
+  top: 34.5%;
+  transform: translateY(-50%);
+  left: 42.7%;
+  width: 15%;
+  height: 14%;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 5% 1%;
+  animation: scrollSlip 5s linear forwards;
+  border-radius: 4px;
+  z-index: 5;
+  overflow: hidden;
+  text-overflow: clip;
+}
+
+.voter-details-container h2 {
+  font-size: 0.4em;
+  font-weight: 700;
+  color: #000;
+  margin: 1px 0;
+  text-align: center;
+  width: 100%;
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.voter-details-container img {
+  width: 40%;
+  height: auto;
+  max-height: 60%;
+  object-fit: contain;
+  margin-top: 3px;
+}
+
+.candidate-image-confirmation {
+  height: 100%;
+}
+
+@keyframes scrollSlip {
+  0% {
+    transform: translateY(-100%);
+    animation-timing-function: ease-out;
+  }
+  40% {
+    transform: translateY(-45%);
+    animation-timing-function: ease-in-out;
+  }
+  56% {
+    transform: translateY(-45%);
+    animation-timing-function: ease-in;
+  }
+  100% {
+    transform: translateY(130%);
+  }
+}
